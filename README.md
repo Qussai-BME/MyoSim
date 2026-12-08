@@ -2,6 +2,8 @@
 
 [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.23418560.svg)](https://zenodo.org/records/23418560) · [Interactive demo](https://myosim-qussai-bme.streamlit.app/)
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/qussai-bme/myosim?utm_source=readme&utm_medium=badge)
+
 > **Research software only.** MyoSim is a local-first, software-only research demonstrator. It is not a medical device, a hardware driver, a clinical validation platform, or evidence that a decoder or assistive system is safe for patient use.
 
 ## Research question
